@@ -1,0 +1,102 @@
+{
+  "brand": "AIVA24",
+  "site": "https://aiva24.io",
+  "repository": "https://github.com/PuginDmia/aiva24-updates",
+  "updated_at": "2026-12-22",
+  "count": 6,
+  "entries": [
+    {
+      "date": "2026-12-22",
+      "title": "Расширенная диагностика готовности сайта к ИИ-поиску (/tools/ai-checker)",
+      "slug": "ai-checker-geo-diagnostics",
+      "category": "geo",
+      "summary": "Бесплатный инструмент проверки сайта для нейросетей получил структурированный разбор, уровни готовности, FAQ и расширенную разметку JSON-LD.",
+      "body_md": "Обновили бесплатный сервис [проверки сайта для нейросетей](https://aiva24.io/tools/ai-checker), который помогает понять, насколько сайт готов к индексации и цитированию в ChatGPT, Perplexity, Google AI, Алисе и Нейро.\n\nЧто добавлено:\n- структурированное текстовое описание критериев проверки в SPA и в пререндере для поисковых роботов;\n- понятные уровни готовности сайта и блок «Что дальше» с практическими шагами;\n- расширенные метаданные, блок частых вопросов (FAQ) и разметка `FAQPage` + `WebApplication` в JSON-LD;\n- ссылка на инструмент закреплена в витрине фактов [`llms.txt`](https://aiva24.io/llms.txt).",
+      "canonical_url": "https://aiva24.io/tools/ai-checker",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-22-ai-checker-geo-diagnostics.md",
+      "tags": [
+        "geo",
+        "seo",
+        "ai-checker",
+        "schema"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Переход продуктовых страниц на разметку SoftwareApplication JSON-LD",
+      "slug": "seo-software-application-schema",
+      "category": "geo",
+      "summary": "Для SaaS-страниц платформы AIVA24 микроразметка обновлена с Product на SoftwareApplication — точнее для поисковых систем и ИИ-ассистентов.",
+      "body_md": "Привели структурированные данные продуктовых страниц к корректному типу Schema.org для облачного ПО: вместо `Product` используется `SoftwareApplication`.\n\nТакже уточнили `title` и `description` страницы [ИИ-агента](https://aiva24.io/products/ai-agent) под ключевой сценарий «ИИ-администратор для бизнеса», чтобы поисковики и ИИ-ответы точнее сопоставляли продукт с запросами клиентов.",
+      "canonical_url": "https://aiva24.io/products/geo-prodvizhenie",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-21-seo-software-application-schema.md",
+      "tags": [
+        "seo",
+        "geo",
+        "schema",
+        "json-ld"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Обновлённые лимиты ИИ-агентов и пакеты сообщений в тарифах",
+      "slug": "pricing-agent-limits-and-messages",
+      "category": "pricing",
+      "summary": "Уточнили прозрачные лимиты числа ИИ-агентов (1 / 2 / 5) и включённых сообщений (500 / 1 500 / 3 000) с возможностью подключения дополнительных агентов.",
+      "body_md": "Сделали тарифную сетку прозрачнее для растущих команд: теперь количество ИИ-агентов и включённый объём сообщений явно отражены в тарифах и контролируются при создании новых агентов.\n\nАктуальные условия и калькулятор стоимости всегда доступны на странице [цен AIVA24](https://aiva24.io/pricing).",
+      "canonical_url": "https://aiva24.io/pricing",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-21-pricing-agent-limits-and-messages.md",
+      "tags": [
+        "pricing",
+        "ai-agent",
+        "limits"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Мультипочтовые ящики, папка «Отправленные» и фильтры в /email",
+      "slug": "email-multi-mailbox-sent-filters",
+      "category": "product",
+      "summary": "В одном аккаунте организации теперь можно подключать несколько SMTP/IMAP-ящиков, отправлять письма из интерфейса и быстро фильтровать входящие.",
+      "body_md": "Прокачали раздел электронной почты внутри платформы AIVA24 для команд продаж и поддержки.\n\nОсновные изменения:\n- поддержка нескольких SMTP/IMAP-почтовых ящиков в рамках одной организации;\n- папка «Отправленные», окно создания нового письма и фильтр по выбранному ящику;\n- наглядное разделение прочитанных и непрочитанных писем, поиск, фильтры и действие «Отметить всё прочитанным».",
+      "canonical_url": "https://aiva24.io/products/ai-agent",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-21-email-multi-mailbox-sent-filters.md",
+      "tags": [
+        "email",
+        "smtp",
+        "imap",
+        "crm"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Bitrix24: синхронизация контактов и умная эскалация диалогов",
+      "slug": "bitrix24-sync-and-escalation",
+      "category": "integrations",
+      "summary": "Усилили интеграцию с открытыми линиями Bitrix24 — контакты синхронизируются точнее, а ответы клиентов после паузы корректно эскалируются.",
+      "body_md": "Доработали обмен данными между ИИ-агентами AIVA24 и открытыми линиями Bitrix24.\n\nЧто изменилось:\n- закрепление `user_id` открытой линии, чтобы не терялась привязка диалога;\n- автоматическая синхронизация исправленного email и телефона контакта;\n- корректная эскалация ответов клиента после паузы этапа и исключение ложных срабатываний на одиночный знак вопроса.",
+      "canonical_url": "https://aiva24.io/products/ai-agent",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-21-bitrix24-sync-and-escalation.md",
+      "tags": [
+        "bitrix24",
+        "integrations",
+        "crm"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Проверка каннибализации тем перед написанием SEO-статьи",
+      "slug": "seo-cannibalization-pre-brief-check",
+      "category": "seo",
+      "summary": "В инструменте плана статьи и контент-плане появилась проверка пересечений с существующими статьями и посадочными страницами ещё до генерации текста.",
+      "body_md": "Добавили раннюю проверку каннибализации в [SEO-модуле AIVA24](https://aiva24.io/products/seo-stati).\n\nТеперь ещё на этапе брифа и контент-плана система предупреждает:\n- если новая статья дублирует коммерческий интент продуктового хаба;\n- как корректно развести информационные статьи и посадочные страницы (`linked_hubs`);\n- какая плотность ключевых фраз оптимальна для заданной длины ключа.",
+      "canonical_url": "https://aiva24.io/products/seo-stati",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-20-seo-cannibalization-pre-brief-check.md",
+      "tags": [
+        "seo",
+        "content",
+        "cannibalization"
+      ]
+    }
+  ]
+}
