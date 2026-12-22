@@ -3,7 +3,7 @@
   "site": "https://aiva24.io",
   "repository": "https://github.com/PuginDmia/aiva24-updates",
   "updated_at": "2026-12-22",
-  "count": 6,
+  "count": 25,
   "entries": [
     {
       "date": "2026-12-22",
@@ -96,6 +96,285 @@
         "seo",
         "content",
         "cannibalization"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Обновление AIVA24: улучшения в SEO-модуле и поисковой выдаче",
+      "slug": "updates-2026-12-19",
+      "category": "seo",
+      "summary": "Мы обновили функционал SEO-инструментов, добавив удобные кнопки переиндексации и повысив надежность сбора данных для исследований.",
+      "body_md": "Что обновили:\n- Добавлены кнопки для быстрой переиндексации из статей через Яндекс и Google.\n- Скорректирован учет источников в соцсетях, а источники с выдержками теперь выводятся на первом месте.\n- Настроено резервное получение поисковой выдачи через Tavily, если Яндекс временно недоступен.",
+      "canonical_url": "https://aiva24.io/products/seo-stati",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-19-updates-2026-12-19.md",
+      "tags": [
+        "seo",
+        "content"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Обновление AIVA24: улучшения SEO-модуля, AI-писателя и чекера",
+      "slug": "updates-2026-12-18",
+      "category": "seo",
+      "summary": "Вышло масштабное обновление платформы, направленное на улучшение качества генерации SEO-статей, точность проверки текста чекером и удобство работы с документами. Мы доработали экспорт в .docx, исправили отображение таймеров AI и оптимизировали работу виджета поддержки.",
+      "body_md": "Что обновили:\n- Добавлена возможность скачивания готовых статей в формате .docx прямо из интерфейса, а также загрузка файлов (.docx, .md, .txt) в диалоге добавления текста.\n- AI-модуль и чекер обучены строже соблюдать нормы объема, правил разметки, дозировки вопросов-крючков и требований к тезисам.\n- Исправлено отображение времени в окне генерации статей и корректно обрабатываются HTML-мнемоники в источниках.\n- Улучшена стабильность работы прокси для ChatGPT и устранены дублирующие сообщения посетителей в чат-виджете.",
+      "canonical_url": "https://aiva24.io/products/seo-stati",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-18-updates-2026-12-18.md",
+      "tags": [
+        "seo",
+        "content"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Обновления платформы AIVA24 за 2026-12-17",
+      "slug": "updates-2026-12-17",
+      "category": "seo",
+      "summary": "Сводка 15 ключевых изменений платформы AIVA24: страница «Проверка на ИИ» — ввод, отчёт с подсветкой, история; показывать Дзен и ИИ-ассистентов в «Заявках и деньгах» даже с нулями.",
+      "body_md": "Что обновили:\n- **marketing:** страница «Проверка на ИИ» — ввод, отчёт с подсветкой, история\n- **report:** показывать Дзен и ИИ-ассистентов в «Заявках и деньгах» даже с нулями\n- **marketing:** «Проверка на ИИ» — хранилище, API, уникальность, история из MCP\n- **seo:** запрет «Короткого ответа» во вступлении и таблиц обязанностей\n- **seo:** refine не выдумывает юридические реквизиты, таймаут рерайта 900 с\n- **agents:** OpenRouter fallback on the primary model when agent models are exhausted\n- **seo:** паспорт стиля проекта не отменяет анти-ИИ правила (анонс вступления, процедуры)\n- **seo:** вопросы реальных читателей из Tavily и семантики в статью\n- **seo:** бейдж последнего изменения показывает «доработана ИИ» и без истории версий\n- **seo:** видно, когда и чем статья переписывалась или редактировалась\n- **seo:** пересчитывать SEO-оценку после генерации и доработки\n- **seo:** обратная перелинковка при публикации, LSI-фразы группы, запас токенов на усилии max\n- **seo:** ручной ИИ-редактор по правилам копирайтера, запасной поиск источников Tavily\n- **seo:** внутренняя перелинковка по семантическому ядру и CTA на привязанные страницы\n- **seo:** убирать HTML-комментарии модели из статьи",
+      "canonical_url": "https://aiva24.io/products/seo-stati",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-17-updates-2026-12-17.md",
+      "tags": [
+        "seo",
+        "content"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Обновление AIVA24: новые SEO-инструменты и модель GPT-6.3-Astra",
+      "slug": "updates-2026-12-16",
+      "category": "seo",
+      "summary": "Вышло масштабное обновление платформы, направленное на улучшение SEO-генератора текстов, интеграцию новой модели GPT-6.3-Astra и расширение возможностей проверки контента на ИI-маркеры.",
+      "body_md": "Что обновили:\n- Добавлена модель GPT-6.3-Astra в каталог подписки с поддержкой высокого усилия рассуждения и улучшенной анти-ИИ редактуры.\n- Встроен новый MCP-инструмент ai_text_check и подсветка фрагментов ИИ в окне статьи с возможностью списания и правок по цене в меню.\n- Лимит текстов-чекеров увеличен до 25 000 знаков за одну проверку.\n- Обновлены SEO-тарифы, структура лендингов, мета-теги и правила генерации статей без лишних вводных конструкций.\n- Проведены технические исправления: восстановлены нишевые лендинги из 404 ошибки, настроены редиректы и улучшена работа с Astra.",
+      "canonical_url": "https://aiva24.io/products/seo-stati",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-16-updates-2026-12-16.md",
+      "tags": [
+        "seo",
+        "content"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Обновление AIVA24: интеграция Threads, A/B-тесты виджетов и SEO-инструменты",
+      "slug": "updates-2026-12-15",
+      "category": "product",
+      "summary": "Вышло масштабное обновление платформы: добавлена поддержка Threads, инструменты A/B-тестирования виджетов, расширен экспорт в YML для Яндекса и улучшена интеграция с Битрикс24.",
+      "body_md": "Что обновили:\n- Добавлены авторизация и автопубликация в социальной сети Threads.\n- Появились инструменты A/B и A/B/n тестирования виджетов, скриптов, бейджей и аналитики воронки.\n- В контекст промптов и результатов инструментов Битрикс24 добавлены ID лидов и сделок.\n- Расширен YML-фид для Яндекса, охватывающий все публичные модули и тарифы.\n- На лендингах и в чат-виджетах улучшен дизайн, адаптировано отображение элементов и исправлены ошибки.",
+      "canonical_url": "https://aiva24.io",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-15-updates-2026-12-15.md",
+      "tags": [
+        "updates",
+        "social",
+        "bitrix24",
+        "seo"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Обновление платформы AIVA24: новые функции и интеграции",
+      "slug": "updates-2026-12-14",
+      "category": "seo",
+      "summary": "Мы выпустили масштабное обновление платформы, улучшившее возможности голосовых роботов, интеграции с CRM и аналитикой, а также SEO-структуру сайта.",
+      "body_md": "Что обновили:\n- Добавлены новые разделы, аудиодемонстрации и калькулятор голоса на странице голосового робота, а также обновлены тарифы и тексты кнопок.\n- Реализована поддержка встроенных кнопок и прямая интеграция MAX WebSocket, а также улучшена синхронизация с Bitrix24 и виджетами.\n- Внедрена автоматическая ротация ключей Tavily API, каталог моделей Gemini и проверка ИНН по ЕГРЮЛ ФНС.\n- Разделены настройки интерфейса и маршрутизация для чата на сайте и виджета обратного звонка с поддержкой одновременной работы.\n- Проведено SEO-обновление страниц, улучшена индексация поисковыми системами и расширена атрибуция аналитики (Метрика, Roistat, UTM).",
+      "canonical_url": "https://aiva24.io/products/seo-stati",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-14-updates-2026-12-14.md",
+      "tags": [
+        "seo",
+        "content",
+        "geo",
+        "social"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Обновление AIVA24: интеграция с Дзен, новые виджеты и SEO-исправления",
+      "slug": "updates-2026-12-13",
+      "category": "product",
+      "summary": "Вышло обновление платформы AIVA24, добавляющее мониторинг комментариев и автоответы ИИ для Яндекс.Дзена, а также улучшающее работу виджетов и SEO-структуру.",
+      "body_md": "Что обновили:\n- Добавлен мониторинг комментариев в Дзене и автоматические ответы ИИ-агента с улучшенной прокруткой и поиском.\n- Появился режим виджета только для обратного вызова (без ИИ-агента) и API таймера квиза.\n- Для анонсов в Дзене теперь приоритетно используется изображение dzen_cover.\n- Исправлена работа SEO-разметки (OfferCatalog, Blog) и динамическая скидка за год, а также оптимизирована sitemap-генерация.\n- Сетевой запрос к хостам Google переведен на принудительное использование IPv4 для стабильности продакшена.",
+      "canonical_url": "https://aiva24.io",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-13-updates-2026-12-13.md",
+      "tags": [
+        "updates",
+        "social",
+        "seo"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Обновление AIVA24: умные напоминания, виджеты и интеграции",
+      "slug": "updates-2026-12-12",
+      "category": "product",
+      "summary": "Вышло свежее обновление платформы AIVA24. Мы улучшили работу AI-моделей, расширили настройки интеграции с Битрикс24 и добавили полезные функции для аналитики и виджетов.",
+      "body_md": "Что обновили:\n- Для движка ChatGPT приоритетной стала подписка ChatGPT, а платный ключ теперь используется как резервный вариант.\n- В инструменте контроля диалогов добавлено автоматическое закрытие чата после исчерпания напоминаний и раздельные интервалы для повтора.\n- Интеграция с Битрикс24 пополнилась правилом стадии отказов, настройкой заполняемых агентом полей в карточке и защитой от дублирования комментариев с AI-саммари.\n- В виджете чата появилась возможность создавать цели Метрики в один клик, а также устранено дублирование приветствий и согласий.\n- Исправлены ошибки в CRM-режиме, кэшировании Битрикс, логировании и сопоставлении посадочных страниц со счетчиками.",
+      "canonical_url": "https://aiva24.io",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-12-updates-2026-12-12.md",
+      "tags": [
+        "updates",
+        "geo",
+        "bitrix24"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Обновления платформы AIVA24 за 2026-12-11",
+      "slug": "updates-2026-12-11",
+      "category": "product",
+      "summary": "Сводка 31 ключевых изменений платформы AIVA24: chat-created tasks go to Bitrix24 when crm_mode=bitrix (З-93); rename cabinets and keep ?cabinet=<id> in the address.",
+      "body_md": "Что обновили:\n- **crm-mode:** chat-created tasks go to Bitrix24 when crm_mode=bitrix (З-93)\n- **org-switcher:** rename cabinets and keep ?cabinet=<id> in the address\n- **heartbeat:** «Битрикс24 / Наша CRM» switch for agent wakes (З-92)\n- **chat-widget:** real MAX logo — official glyph on brand gradient (#471AFF→#9500FF)\n- **chat-widget:** channels strip inside the chat window\n- **agents:** «Сердцебиение» tab for client agents and heartbeat last run in MCP card (З-91)\n- **chat-widget:** Telegram icon path rendered as a blob — use a clean paper plane\n- **chat-widget:** channel panel was invisible — display:none !important beat the inline style\n- **chat-widget:** channel hover labels — styled pill next to the button\n- **chat-widget:** messenger channels — menu on bubble click\n- **chat-widget:** duplicate button — copy widget settings for another site\n- **dialog-watch:** \"outside stages\" is not \"waiting to send\" in the pass note\n- **chat-widget:** fixed quick replies are a start menu — first message only\n- **dialog-watch:** sending mode with limits and Bitrix stage rule\n- **chat-widget:** configurable quick reply buttons (design.quick_replies, quick_btn_style)\n- **dialog-watch:** fail closed until the privacy setting is loaded\n- **graph:** stop waiting when the rebuild container disappears\n- **agents:** dialog watch observer in observe-only mode (З-87, step а)\n- **site:** роботам возвращены «Реквизиты», «ИИ-чекер» и «Проверка текста на ИИ» (З-88)\n- **seo:** stamp project_id in plan site-pages sync rows (500 on apply)\n- **bitrix24:** main funnel fallback when deal categories method missing\n- **agent-editor:** keep client tabs for text-only agents, theme the autonomous tabs\n- **bitrix24:** agent moves CRM card through funnel stages\n- **ayva-chat:** веб-поиск Tavily в GLM-ветке + звонки через прокси (#310)\n- **ayva-chat:** zai_text требует prompt — резерв GLM падал с TypeError (#309)\n- **seo:** партия 6 — ИИ для застройщиков (#308)\n- **seo:** партия 5 — ИИ для салонов красоты и ИИ для психологов (#307)\n- **seo:** demo.note у страниц партии 4 — падала сборка фронта (TS2322) (#306)\n- **seo:** партия 4 страниц услуг — ИИ-рекрутер, ИИ для юристов, ИИ для Битрикс24 (#305)\n- **privacy:** маска по организациям — список организаций потока, страница администратора, обкатка настоящего мозга\n- **bitrix24,crm:** carry dialog history into reopened line chat and let agents update contact card",
+      "canonical_url": "https://aiva24.io",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-11-updates-2026-12-11.md",
+      "tags": [
+        "updates",
+        "seo",
+        "bitrix24"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Обновление AIVA24: ИИ-агенты, SEO-инструменты и интеграции",
+      "slug": "updates-2026-12-10",
+      "category": "seo",
+      "summary": "Вышло масштабное обновление платформы, которое улучшило работу ИИ-агентов, SEO-планирование, безопасность конфиденциальных данных и интеграцию с CRM Bitrix24.",
+      "body_md": "Что обновили:\n- Добавлен счётчик сообщений ИИ-агента в сайдбаре и функция публикации кратких итогов чата в таймлайн лидов и сделок Bitrix24.\n- Появились новые возможности для SEO: импорт и редактирование готовых статей клиента, фильтр коммерческих страниц и загрузка данных с сайта без ограничений плана.\n- Повышена безопасность платформы: закрыта уязвимость XSS при импорте статей и улучшена фильтрация меток приватности в ответах модели.\n- Исправлены ошибки в графах связей, корректности расчёта отчётов о потерях и обработке метатегов для целевых страниц.",
+      "canonical_url": "https://aiva24.io/products/seo-stati",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-10-updates-2026-12-10.md",
+      "tags": [
+        "seo",
+        "content",
+        "bitrix24"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Обновление AIVA24: новые коммерческие страницы и SEO-инструменты",
+      "slug": "updates-2026-12-09",
+      "category": "product",
+      "summary": "Выпустили масштабное обновление платформы и сайта AIVA24, улучшающее SEO-структуру коммерческих страниц, интерфейс демонстраций и стабильность интерфейса.",
+      "body_md": "Что обновили:\n- Добавлена новая партия коммерческих страниц и обновлена структура перелинковки для SEO и MCP.\n- На страницах услуг и голосового робота появились интерактивные виджеты живых демо, новые тарифы и кнопки целевых действий.\n- Улучшена стабильность интерфейса: устранено мерцание заголовков, зафиксирована высота чата и оптимизирована работа с Битрикс24.\n- В еженедельные отчеты добавлены метрики SEO-сборов и недельный темп прироста.",
+      "canonical_url": "https://aiva24.io",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-09-updates-2026-12-09.md",
+      "tags": [
+        "updates",
+        "seo"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Обновления платформы AIVA24 за 2026-12-08",
+      "slug": "updates-2026-12-08",
+      "category": "product",
+      "summary": "Сводка 20 ключевых изменений платформы AIVA24: separate Dzen cover style and prompt settings in autopilot; партия 2 коммерческих страниц — маркетплейсы, MAX, продажи, выбор ассистента, отели, цены (З-31/З-69).",
+      "body_md": "Что обновили:\n- **product:** separate Dzen cover style and prompt settings in autopilot\n- **site:** партия 2 коммерческих страниц — маркетплейсы, MAX, продажи, выбор ассистента, отели, цены (З-31/З-69)\n- **messenger:** destructure onClose, onReopen, onMarkRead props in ConversationItem\n- **messenger:** add 'no reply needed' to context menu and header bar\n- **product:** per-project Dzen session with explicit project checkboxes\n- **messenger:** close/reopen dialogs, reliable notifications & perf\n- **product:** chat widget attribution, Roistat sync, and Yandex.Metrika goals\n- **product:** preserve visit_id and attribution in analytics reports for registrations\n- **widget:** typewriter streaming effect for initial greeting and clean BTN reveal\n- **widget:** animate live typing indicator before showing initial greeting\n- **product:** pass quiz URL answers to chat widget greeting and agent context\n- **webmaster:** fallback to query-analytics/list for queries and add retries\n- **bitrix24:** serialize per-conv mirroring, retry network errors, and backfill missed history on new chat\n- **widget:** mirror greeting and PD consent notice to Bitrix24 on dialog start\n- **site:** redesign products mega-menu into 4 balanced columns\n- **site:** страницы услуг v2 — против конкурентов (З-31/З-69)\n- **site:** коммерческие страницы «ИИ-звонки», «Голосовой робот», «Создание ИИ-ассистента» (З-31/З-69)\n- **max:** define previewPdText and previewPdUrl in MaxBotEditDialog\n- **max:** add PD consent settings to MAX bot config\n- **дзен:** чистка ИИ-признаков в рерайте — те же настройки ai_clean_* проекта",
+      "canonical_url": "https://aiva24.io",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-08-updates-2026-12-08.md",
+      "tags": [
+        "updates",
+        "messenger",
+        "bitrix24"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Обновление AIVA24: улучшения виджета, SEO-автопилота и интеграции с Битрикс24",
+      "slug": "updates-2026-12-07",
+      "category": "product",
+      "summary": "Вышло масштабное обновление платформы, направленное на улучшение работы чат-виджета, SEO-инструментов и стабильности интеграции с CRM Битрикс24.",
+      "body_md": "Что обновили:\n- Добавлен настраиваемый чекбокс согласия на обработку персональных данных в виджете с поддержкой режимов сообщений и чекбокса.\n- В виджете появились проактивный ИИ-агент на намерениях покинуть страницу и генератор проактивных фраз на основе базы знаний агента.\n- В SEO-автопилоте реализованы настройки очистки текста от признаков ИИ, проверка привязки страницы перед генерацией плана и передача SEO-проектов между организациями.\n- В интеграции с Битрикс24 улучшен выбор источников CRM через поисковый комбобокс, добавлено дублирование приветственного сообщения и оптимизирована обработка OAuth-ошибок.\n- В маркетинговых настройках добавлена поддержка пользовательских UTM-меток.",
+      "canonical_url": "https://aiva24.io",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-07-updates-2026-12-07.md",
+      "tags": [
+        "updates",
+        "seo",
+        "bitrix24"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Обновление AIVA24: новые лендинги и актуальные тарифы",
+      "slug": "updates-2026-12-06",
+      "category": "pricing",
+      "summary": "Мы запустили новую страницу для продвижения в ИИ-поиске и обновили тарифы на онлайн-запись и услуги администратора. Также проведены работы по улучшению SEO-структуры и разделов с руководствами.",
+      "body_md": "Что обновили:\n- Добавлена новая посадочная страница для продвижения в ИИ-поиске (/products/geo-prodvizhenie).\n- Актуализированы тарифы и отображение цен для администраторов и онлайн-записи.\n- Синхронизированы тарифные планы и калькулятор с SEO-страницами под ключ.\n- Улучшены разделы руководств, категории блога и служебные страницы.",
+      "canonical_url": "https://aiva24.io/pricing",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-06-updates-2026-12-06.md",
+      "tags": [
+        "pricing",
+        "geo",
+        "seo"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Обновление AIVA24: умный выбор прокси, трассировка агента и SEO",
+      "slug": "updates-2026-12-05",
+      "category": "seo",
+      "summary": "Мы выпустили улучшения для SEO-модуля, работы AI-агентов и стабильности развертывания платформы.",
+      "body_md": "Что обновили:\n- AI-агенты: добавлен автоматический выбор самого быстрого рабочего прокси с отказоустойчивостью, а живые ответы теперь содержат детальную трассировку.\n- SEO и карта покрытия: появилась привязка групп ключевых слов к страницам сайта в личном кабинете и через MCP, а также исправлено сохранение правок.\n- Проверка фактов: цены и условия клиента теперь защищены от сторонней верификации.\n- Интерфейс: оптимизировано отображение таблиц прокси и улучшена грамматика в отчетах.",
+      "canonical_url": "https://aiva24.io/products/seo-stati",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-05-updates-2026-12-05.md",
+      "tags": [
+        "seo",
+        "content"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Обновление AIVA24: тарифы, безопасность данных и новые функции",
+      "slug": "updates-2026-12-04",
+      "category": "pricing",
+      "summary": "Вышло крупное обновление платформы AIVA24. Мы обновили тарифную сетку на сайте, расширили возможности администрирования и усилили защиту персональных данных при работе с ИИ.",
+      "body_md": "Что обновили:\n- На сайте и в меню обновлена информация о тарифах, убраны отдельные цены на модули.\n- В панели администратора появилась возможность переименовывать организации и управлять ими из карточки пользователя, а также напрямую начислять коины.\n- Реализованы важные обновления по безопасности: данные обезличиваются до отправки в ИИ, а ключи интеграций вынесены в настройки администратора.\n- Добавлены новые функции для интеграций с MAX и Bitrix24, а также улучшения в Контент-фабрику.",
+      "canonical_url": "https://aiva24.io/pricing",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-04-updates-2026-12-04.md",
+      "tags": [
+        "pricing",
+        "bitrix24"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Обновление AIVA24: тарифы, шлюз и улучшения виджета",
+      "slug": "updates-2026-12-03",
+      "category": "product",
+      "summary": "Вышло масштабное обновление платформы: внедрена новая линейка тарифов с единым источником цен, запущен первый этап шлюза обезличивания и улучшена стабильность виджета и графиков.",
+      "body_md": "Что обновили:\n- Добавлена новая линейка тарифов («Старт», «Бизнес», «Профи») с актуализацией цен на сайте и в личном кабинете.\n- Запущен нулевой этап шлюза обезличивания: реализовано ядро, выгрузка тревог и страница администратора.\n- В виджет добавлена поддержка триггера #aiva-chat, отдельной страницы /chat и дедупликация сообщений.\n- Улучшен классификатор графа для корректной обработки переименованных заголовков документов.",
+      "canonical_url": "https://aiva24.io",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-03-updates-2026-12-03.md",
+      "tags": [
+        "updates",
+        "pricing"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Обновление AIVA24: улучшения виджета, интеграции и интерфейса",
+      "slug": "updates-2026-12-02",
+      "category": "product",
+      "summary": "Мы выпустили улучшения для чат-виджета, интеграции с Битрикс24 и интерфейса платформы, повышающие стабильность работы и удобство настройки.",
+      "body_md": "Что обновили:\n- Добавлено зеркалирование веб-виджета чата и учет паузы оператора в интеграции с Битрикс24, а также исключена пауза ИИ-агента при системных сообщениях.\n- Появились новые инструменты chat_widget_* для настройки онлайн-чата через MCP.\n- Интерфейс разделов меню /content, ModelsMarket и ContentLogs переведен на русский язык.\n- Улучшены стили кнопок и иконок виджета чата, исправлена видимость интерфейса записи звука и оптимизирована дедупликация опросов.",
+      "canonical_url": "https://aiva24.io",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-02-updates-2026-12-02.md",
+      "tags": [
+        "updates",
+        "bitrix24",
+        "messenger"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Обновления платформы AIVA24 за 2026-12-01",
+      "slug": "updates-2026-12-01",
+      "category": "integrations",
+      "summary": "Сводка 22 ключевых изменений платформы AIVA24: show app.info INSTALLED, event.get bindings and last_event in UI; verify event.bind via event.get and log operator reply errors.",
+      "body_md": "Что обновили:\n- **bitrix24:** show app.info INSTALLED, event.get bindings and last_event in UI\n- **bitrix24:** verify event.bind via event.get and log operator reply errors\n- **bitrix24:** unwrap integrations array in Bitrix24Dialog channel list\n- **bitrix24:** do not overwrite portal domain with oauth.bitrix.info\n- **vcru:** add file_chooser fallback for image upload in modal editor\n- **vcru:** upload cover/images via file input instead of typing raw URL text\n- **vcru:** seed auth-refresh-token in localStorage, persist rotated cookie, and use modal=editor\n- **bitrix24:** allow mapping each AIVA channel/bot to its own Open Line\n- **vcru:** use desktop User-Agent and wait for auth-refresh-remember exchange\n- **vcru:** check homepage Write button and report cookie names on session error\n- **bitrix24:** handle OAuth code on app handler URL so redirect_uri matches\n- **vcru:** strict RFC6265 cookie validation and bash line-continuation handling\n- **vcru:** wait for SPA hydration before checking session and support cURL $'...' quoting\n- **bitrix24:** add direct 1-click OAuth authorization button\n- **product:** vc.ru session auto-publishing via Playwright without index wait\n- **bitrix24:** parse ONAPPINSTALL auth[access_token] payload for API-only apps\n- **product:** add Bitrix24 Open Lines connector integration\n- **product:** trigger AI agent on MAX bot webhook and fix operator intervention control\n- **seo-tracker:** v1.8 — ПФ посадочных, детекторы роста GSC и приоритеты P0–P3\n- **product:** add Tavily low-credit Telegram alerts for admin\n- **product:** add re-check button and cache timer to AI checker\n- **product:** enable real internet_search & scrape_website in agent test chat and add INN fast-path",
+      "canonical_url": "https://aiva24.io/products/ai-agent",
+      "source_url": "https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-01-updates-2026-12-01.md",
+      "tags": [
+        "bitrix24",
+        "crm",
+        "seo-tracker"
       ]
     }
   ]

@@ -56,3 +56,174 @@
 
 - Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
 - Исходная запись: [`updates/2026-12-20-seo-cannibalization-pre-brief-check.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-20-seo-cannibalization-pre-brief-check.md)
+
+## 2026-12-19 — Обновление AIVA24: улучшения в SEO-модуле и поисковой выдаче
+
+**Категория:** `seo` · **Теги:** `seo` · `content`
+
+Мы обновили функционал SEO-инструментов, добавив удобные кнопки переиндексации и повысив надежность сбора данных для исследований.
+
+- Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
+- Исходная запись: [`updates/2026-12-19-updates-2026-12-19.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-19-updates-2026-12-19.md)
+
+## 2026-12-18 — Обновление AIVA24: улучшения SEO-модуля, AI-писателя и чекера
+
+**Категория:** `seo` · **Теги:** `seo` · `content`
+
+Вышло масштабное обновление платформы, направленное на улучшение качества генерации SEO-статей, точность проверки текста чекером и удобство работы с документами. Мы доработали экспорт в .docx, исправили отображение таймеров AI и оптимизировали работу виджета поддержки.
+
+- Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
+- Исходная запись: [`updates/2026-12-18-updates-2026-12-18.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-18-updates-2026-12-18.md)
+
+## 2026-12-17 — Обновления платформы AIVA24 за 2026-12-17
+
+**Категория:** `seo` · **Теги:** `seo` · `content`
+
+Сводка 15 ключевых изменений платформы AIVA24: страница «Проверка на ИИ» — ввод, отчёт с подсветкой, история; показывать Дзен и ИИ-ассистентов в «Заявках и деньгах» даже с нулями.
+
+- Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
+- Исходная запись: [`updates/2026-12-17-updates-2026-12-17.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-17-updates-2026-12-17.md)
+
+## 2026-12-16 — Обновление AIVA24: новые SEO-инструменты и модель GPT-6.3-Astra
+
+**Категория:** `seo` · **Теги:** `seo` · `content`
+
+Вышло масштабное обновление платформы, направленное на улучшение SEO-генератора текстов, интеграцию новой модели GPT-6.3-Astra и расширение возможностей проверки контента на ИI-маркеры.
+
+- Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
+- Исходная запись: [`updates/2026-12-16-updates-2026-12-16.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-16-updates-2026-12-16.md)
+
+## 2026-12-15 — Обновление AIVA24: интеграция Threads, A/B-тесты виджетов и SEO-инструменты
+
+**Категория:** `product` · **Теги:** `updates` · `social` · `bitrix24` · `seo`
+
+Вышло масштабное обновление платформы: добавлена поддержка Threads, инструменты A/B-тестирования виджетов, расширен экспорт в YML для Яндекса и улучшена интеграция с Битрикс24.
+
+- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Исходная запись: [`updates/2026-12-15-updates-2026-12-15.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-15-updates-2026-12-15.md)
+
+## 2026-12-14 — Обновление платформы AIVA24: новые функции и интеграции
+
+**Категория:** `seo` · **Теги:** `seo` · `content` · `geo` · `social`
+
+Мы выпустили масштабное обновление платформы, улучшившее возможности голосовых роботов, интеграции с CRM и аналитикой, а также SEO-структуру сайта.
+
+- Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
+- Исходная запись: [`updates/2026-12-14-updates-2026-12-14.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-14-updates-2026-12-14.md)
+
+## 2026-12-13 — Обновление AIVA24: интеграция с Дзен, новые виджеты и SEO-исправления
+
+**Категория:** `product` · **Теги:** `updates` · `social` · `seo`
+
+Вышло обновление платформы AIVA24, добавляющее мониторинг комментариев и автоответы ИИ для Яндекс.Дзена, а также улучшающее работу виджетов и SEO-структуру.
+
+- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Исходная запись: [`updates/2026-12-13-updates-2026-12-13.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-13-updates-2026-12-13.md)
+
+## 2026-12-12 — Обновление AIVA24: умные напоминания, виджеты и интеграции
+
+**Категория:** `product` · **Теги:** `updates` · `geo` · `bitrix24`
+
+Вышло свежее обновление платформы AIVA24. Мы улучшили работу AI-моделей, расширили настройки интеграции с Битрикс24 и добавили полезные функции для аналитики и виджетов.
+
+- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Исходная запись: [`updates/2026-12-12-updates-2026-12-12.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-12-updates-2026-12-12.md)
+
+## 2026-12-11 — Обновления платформы AIVA24 за 2026-12-11
+
+**Категория:** `product` · **Теги:** `updates` · `seo` · `bitrix24`
+
+Сводка 31 ключевых изменений платформы AIVA24: chat-created tasks go to Bitrix24 when crm_mode=bitrix (З-93); rename cabinets and keep ?cabinet=<id> in the address.
+
+- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Исходная запись: [`updates/2026-12-11-updates-2026-12-11.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-11-updates-2026-12-11.md)
+
+## 2026-12-10 — Обновление AIVA24: ИИ-агенты, SEO-инструменты и интеграции
+
+**Категория:** `seo` · **Теги:** `seo` · `content` · `bitrix24`
+
+Вышло масштабное обновление платформы, которое улучшило работу ИИ-агентов, SEO-планирование, безопасность конфиденциальных данных и интеграцию с CRM Bitrix24.
+
+- Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
+- Исходная запись: [`updates/2026-12-10-updates-2026-12-10.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-10-updates-2026-12-10.md)
+
+## 2026-12-09 — Обновление AIVA24: новые коммерческие страницы и SEO-инструменты
+
+**Категория:** `product` · **Теги:** `updates` · `seo`
+
+Выпустили масштабное обновление платформы и сайта AIVA24, улучшающее SEO-структуру коммерческих страниц, интерфейс демонстраций и стабильность интерфейса.
+
+- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Исходная запись: [`updates/2026-12-09-updates-2026-12-09.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-09-updates-2026-12-09.md)
+
+## 2026-12-08 — Обновления платформы AIVA24 за 2026-12-08
+
+**Категория:** `product` · **Теги:** `updates` · `messenger` · `bitrix24`
+
+Сводка 20 ключевых изменений платформы AIVA24: separate Dzen cover style and prompt settings in autopilot; партия 2 коммерческих страниц — маркетплейсы, MAX, продажи, выбор ассистента, отели, цены (З-31/З-69).
+
+- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Исходная запись: [`updates/2026-12-08-updates-2026-12-08.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-08-updates-2026-12-08.md)
+
+## 2026-12-07 — Обновление AIVA24: улучшения виджета, SEO-автопилота и интеграции с Битрикс24
+
+**Категория:** `product` · **Теги:** `updates` · `seo` · `bitrix24`
+
+Вышло масштабное обновление платформы, направленное на улучшение работы чат-виджета, SEO-инструментов и стабильности интеграции с CRM Битрикс24.
+
+- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Исходная запись: [`updates/2026-12-07-updates-2026-12-07.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-07-updates-2026-12-07.md)
+
+## 2026-12-06 — Обновление AIVA24: новые лендинги и актуальные тарифы
+
+**Категория:** `pricing` · **Теги:** `pricing` · `geo` · `seo`
+
+Мы запустили новую страницу для продвижения в ИИ-поиске и обновили тарифы на онлайн-запись и услуги администратора. Также проведены работы по улучшению SEO-структуры и разделов с руководствами.
+
+- Подробнее на сайте: [https://aiva24.io/pricing](https://aiva24.io/pricing)
+- Исходная запись: [`updates/2026-12-06-updates-2026-12-06.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-06-updates-2026-12-06.md)
+
+## 2026-12-05 — Обновление AIVA24: умный выбор прокси, трассировка агента и SEO
+
+**Категория:** `seo` · **Теги:** `seo` · `content`
+
+Мы выпустили улучшения для SEO-модуля, работы AI-агентов и стабильности развертывания платформы.
+
+- Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
+- Исходная запись: [`updates/2026-12-05-updates-2026-12-05.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-05-updates-2026-12-05.md)
+
+## 2026-12-04 — Обновление AIVA24: тарифы, безопасность данных и новые функции
+
+**Категория:** `pricing` · **Теги:** `pricing` · `bitrix24`
+
+Вышло крупное обновление платформы AIVA24. Мы обновили тарифную сетку на сайте, расширили возможности администрирования и усилили защиту персональных данных при работе с ИИ.
+
+- Подробнее на сайте: [https://aiva24.io/pricing](https://aiva24.io/pricing)
+- Исходная запись: [`updates/2026-12-04-updates-2026-12-04.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-04-updates-2026-12-04.md)
+
+## 2026-12-03 — Обновление AIVA24: тарифы, шлюз и улучшения виджета
+
+**Категория:** `product` · **Теги:** `updates` · `pricing`
+
+Вышло масштабное обновление платформы: внедрена новая линейка тарифов с единым источником цен, запущен первый этап шлюза обезличивания и улучшена стабильность виджета и графиков.
+
+- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Исходная запись: [`updates/2026-12-03-updates-2026-12-03.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-03-updates-2026-12-03.md)
+
+## 2026-12-02 — Обновление AIVA24: улучшения виджета, интеграции и интерфейса
+
+**Категория:** `product` · **Теги:** `updates` · `bitrix24` · `messenger`
+
+Мы выпустили улучшения для чат-виджета, интеграции с Битрикс24 и интерфейса платформы, повышающие стабильность работы и удобство настройки.
+
+- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Исходная запись: [`updates/2026-12-02-updates-2026-12-02.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-02-updates-2026-12-02.md)
+
+## 2026-12-01 — Обновления платформы AIVA24 за 2026-12-01
+
+**Категория:** `integrations` · **Теги:** `bitrix24` · `crm` · `seo-tracker`
+
+Сводка 22 ключевых изменений платформы AIVA24: show app.info INSTALLED, event.get bindings and last_event in UI; verify event.bind via event.get and log operator reply errors.
+
+- Подробнее на сайте: [https://aiva24.io/products/ai-agent](https://aiva24.io/products/ai-agent)
+- Исходная запись: [`updates/2026-12-01-updates-2026-12-01.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-01-updates-2026-12-01.md)
