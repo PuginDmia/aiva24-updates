@@ -3,6 +3,15 @@
 > Автогенерируется из папки [`updates/`](./updates) скриптом `scripts/build_feed.py`.
 > Версия на сайте: [https://aiva24.io/changelog](https://aiva24.io/changelog) · JSON-фид: [`data/changelog.json`](./data/changelog.json).
 
+## 2026-12-22 — Обновление AIVA24: улучшения интеграций и SEO
+
+**Категория:** `seo` · **Теги:** `seo` · `content` · `email` · `geo`
+
+Мы выпустили обновления платформы, направленные на повышение стабильности интеграций, улучшение интерфейса обучения и SEO-оптимизацию страниц.
+
+- Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
+- Исходная запись: [`updates/2026-12-22-updates-2026-12-22.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-22-updates-2026-12-22.md)
+
 ## 2026-12-22 — Расширенная диагностика готовности сайта к ИИ-поиску (/tools/ai-checker)
 
 **Категория:** `geo` · **Теги:** `geo` · `seo` · `ai-checker` · `schema`
