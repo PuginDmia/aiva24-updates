@@ -3,13 +3,31 @@
 > Автогенерируется из папки [`updates/`](./updates) скриптом `scripts/build_feed.py`.
 > Версия на сайте: [https://aiva24.io/changelog](https://aiva24.io/changelog) · JSON-фид: [`data/changelog.json`](./data/changelog.json).
 
-## 2026-12-22 — Обновление AIVA24: улучшения интеграций и SEO
+## 2026-12-24 — Обновление AIVA24: тарифы в оплате, SEO и интеграции
 
-**Категория:** `seo` · **Теги:** `seo` · `content` · `email` · `geo`
+**Категория:** `product` · **Теги:** `updates` · `bitrix24` · `seo` · `seo-tracker`
 
-Мы выпустили обновления платформы, направленные на повышение стабильности интеграций, улучшение интерфейса обучения и SEO-оптимизацию страниц.
+Вышло обновление платформы с расширенными возможностями биллинга, улучшенной SEO-аналитикой, стабильной работой интеграций и новыми правилами лимитов.
 
-- Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
+- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Исходная запись: [`updates/2026-12-24-updates-2026-12-24.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-24-updates-2026-12-24.md)
+
+## 2026-12-23 — Обновление AIVA24: интеграция с CRM, SEO и умные сценарии
+
+**Категория:** `product` · **Теги:** `crm` · `bitrix24` · `messenger` · `seo-tracker`
+
+Вышло декабрьское обновление платформы AIVA24, улучшающее автоматизацию в CRM, работу с SEO-модулем и интеграцию с Битрикс24.
+
+- Подробнее на сайте: [https://aiva24.io/products/ai-agent](https://aiva24.io/products/ai-agent)
+- Исходная запись: [`updates/2026-12-23-updates-2026-12-23.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-23-updates-2026-12-23.md)
+
+## 2026-12-22 — Синхронизация таймлайнов контактов и сделок в CRM
+
+**Категория:** `product` · **Теги:** `crm`
+
+Мы обновили логику отображения истории в AIVA24 для повышения удобства работы менеджеров.
+
+- Подробнее на сайте: [https://aiva24.io/products/ai-agent](https://aiva24.io/products/ai-agent)
 - Исходная запись: [`updates/2026-12-22-updates-2026-12-22.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-22-updates-2026-12-22.md)
 
 ## 2026-12-22 — Расширенная диагностика готовности сайта к ИИ-поиску (/tools/ai-checker)
