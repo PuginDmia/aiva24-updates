@@ -3,13 +3,22 @@
 > Автогенерируется из папки [`updates/`](./updates) скриптом `scripts/build_feed.py`.
 > Версия на сайте: [https://aiva24.io/changelog](https://aiva24.io/changelog) · JSON-фид: [`data/changelog.json`](./data/changelog.json).
 
-## 2026-12-24 — Обновление AIVA24: тарифы в оплате, SEO и интеграции
+## 2026-12-25 — Обновление AIVA24: улучшение голосовых звонков, SEO-модуля и мессенджера
 
-**Категория:** `product` · **Теги:** `updates` · `bitrix24` · `seo` · `seo-tracker`
+**Категория:** `seo` · **Теги:** `seo` · `content` · `messenger` · `voice` · `pricing`
 
-Вышло обновление платформы с расширенными возможностями биллинга, улучшенной SEO-аналитикой, стабильной работой интеграций и новыми правилами лимитов.
+Выпустили масштабное обновление платформы: улучшили стабильность голосовых вызовов OpenAI, расширили возможности Telegram-мессенджера и оптимизировали SEO-инструменты для работы со статьями.
 
-- Подробнее на сайте: [https://aiva24.io](https://aiva24.io)
+- Подробнее на сайте: [https://aiva24.io/products/seo-stati](https://aiva24.io/products/seo-stati)
+- Исходная запись: [`updates/2026-12-25-updates-2026-12-25.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-25-updates-2026-12-25.md)
+
+## 2026-12-24 — Обновление тарифов и биллинга в AIVA24
+
+**Категория:** `pricing` · **Теги:** `pricing`
+
+Мы обновили тарифную сетку и условия оплаты, добавив гибкие пакеты минут, новые возможности интеграции с CRM и улучшив интерфейс управления подписками.
+
+- Подробнее на сайте: [https://aiva24.io/pricing](https://aiva24.io/pricing)
 - Исходная запись: [`updates/2026-12-24-updates-2026-12-24.md`](https://github.com/PuginDmia/aiva24-updates/blob/main/updates/2026-12-24-updates-2026-12-24.md)
 
 ## 2026-12-23 — Обновление AIVA24: интеграция с CRM, SEO и умные сценарии
